@@ -252,7 +252,7 @@ const LoadingSpinner = () => (
 
 // --- 3. AI API CALLER FUNCTION ---
 
-const API_KEY = "AIzaSyANYe4652pRCXrk5jAsfYTr-n5tJsjC3pM"; // User provided API Key
+const API_KEY = "AIzaSyBXX-fWTyM3KnWpjn0NdZ5R8a-USFQXSL0"; // User provided API Key
 const API_URL_BASE = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${API_KEY}`;
 const MAX_RETRIES = 3;
 
